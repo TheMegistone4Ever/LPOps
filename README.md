@@ -207,7 +207,7 @@ mentioned, assumes initial BFS from slack variables). Key features:
     * Minimum ratio test (argmin).
     * Updating the basis and tableau.
 * **Large Matrix Handling**:
-    * Use block processing for some matrix operations to manage memory.
+    * Uses block processing for some matrix operations to manage memory.
     * Switches between direct matrix inversion (`numpy.linalg.inv`) and LU factorization (`scipy.linalg.lu_factor`,
       `lu_solve`) based on matrix size (`inversion_threshold`) for solving linear systems involving the basis
       matrix $B$.
@@ -266,7 +266,7 @@ Running the `analysis.py` script will produce detailed logs in `analysis.log` an
   average scores.
 
 The script is designed to confirm or refine such findings and provide a robust comparison across different model
-structures. Should consult the output of `analysis.py` for the specific coefficients and scores determined by the
+structures. Consult the output of `analysis.py` for the specific coefficients and scores determined by the
 current run.
 
 ## 5. Visualization of Empirical Analysis
